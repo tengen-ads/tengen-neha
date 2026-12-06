@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#001310">
+<title>NEHA ARMY</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1996080198416997');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1996080198416997&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  background: #001310;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(ellipse at 50% 45%,
+    #003d30 0%, #001d19 48%, #001013 100%);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+#neha-page {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 12px;
+}
+
+.main-card {
+  width: min(100%, 530px);
+  aspect-ratio: 9 / 16;
+  max-height: calc(100svh - 40px);
+  min-height: 610px;
+  padding: clamp(20px, 5vw, 36px) 19px;
+  border-radius: 38px;
+  border: 1px solid rgba(0,255,170,0.22);
+  background:
+    radial-gradient(ellipse at 50% 48%,
+    #06221f 0%, #04171c 65%, #03151b 100%);
+  box-shadow:
+    0 0 20px rgba(0,255,150,0.12),
+    0 0 55px rgba(0,255,150,0.13),
+    inset 0 0 25px rgba(0,255,150,0.025);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-wrap {
+  width: clamp(105px, 28vw, 155px);
+  aspect-ratio: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  animation: logoFloat 3s ease-in-out infinite;
+}
+
+.logo-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 2px solid #00ffc3;
+  box-shadow:
+    0 0 10px #00ffc3,
+    0 0 25px rgba(0,255,180,0.7);
+  animation: pulse 2s infinite;
+}
+
+.logo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #08e9d0;
+  box-shadow: 0 0 20px rgba(0,255,210,0.5);
+}
+
+@keyframes logoFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes pulse {
+  0%,100% {
+    box-shadow: 0 0 10px #00ffc3, 0 0 20px #00ffc3;
+  }
+  50% {
+    box-shadow: 0 0 18px #00ffc3, 0 0 38px #00ffc3;
+  }
+}
+
+.badge {
+  padding: 11px 20px;
+  border-radius: 40px;
+  background: rgba(0,255,165,0.08);
+  border: 1px solid rgba(0,255,170,0.35);
+  color: #16f6a2;
+  font-size: clamp(10px, 3vw, 15px);
+  font-weight: 800;
+  letter-spacing: 2px;
+  animation: fadeUp 1s ease both;
+}
+
+.headline {
+  font-size: clamp(30px, 8vw, 43px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(255,255,255,0.08);
+  animation: fadeUp 1s ease both;
+}
+
+.headline span {
+  display: block;
+  color: #00e9ac;
+  text-shadow: 0 0 18px rgba(0,255,180,0.3);
+}
+
+.sub-heading {
+  color: #15efa0;
+  font-size: clamp(13px, 3.8vw, 19px);
+  font-weight: 800;
+  line-height: 1.5;
+  animation: fadeUp 1.2s ease both;
+}
+
+.description {
+  color: #aebbc2;
+  font-size: clamp(13px, 3.7vw, 18px);
+  line-height: 1.8;
+  max-width: 360px;
+}
+
+.join-button {
+  width: 100%;
+  min-height: 68px;
+  border: none;
+  border-radius: 27px;
+  background: linear-gradient(110deg,#00ef91,#00d9e9);
+  color: #00130f;
+  font-size: clamp(17px, 5vw, 27px);
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow:
+    0 0 20px rgba(0,255,150,0.25),
+    0 0 40px rgba(0,255,150,0.15);
+  transition: 0.25s;
+  animation: buttonGlow 2s infinite;
+}
+
+.join-button:active {
+  transform: scale(0.96);
+}
+
+@keyframes buttonGlow {
+  0%,100% { box-shadow: 0 0 18px rgba(0,255,150,.3); }
+  50% { box-shadow: 0 0 35px rgba(0,255,150,.55); }
+}
+
+.access {
+  color: #21dff2;
+  font-size: clamp(11px, 3.2vw, 15px);
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.timer {
+  color: #12eaa1;
+  font-size: clamp(11px, 3.2vw, 15px);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.stats {
+  width: 100%;
+  border-top: 1px solid rgba(255,255,255,0.10);
+  padding-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 5px;
+}
+
+.stat strong {
+  display: block;
+  color: #12e9b3;
+  font-size: clamp(20px, 6vw, 30px);
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.stat small {
+  color: #9baeb5;
+  font-size: clamp(9px, 2.7vw, 13px);
+  letter-spacing: 1.4px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 380px) {
+  .main-card {
+    padding: 18px 15px;
+    border-radius: 29px;
+  }
+
+  .join-button {
+    min-height: 60px;
+    border-radius: 22px;
+  }
+
+  .stats {
+    padding-top: 20px;
+  }
+}
+
+/* Short screen adjustment */
+@media (max-height: 720px) {
+  #neha-page {
+    padding: 10px;
+  }
+
+  .main-card {
+    min-height: 0;
+    height: calc(100svh - 20px);
+    padding: 14px;
+    border-radius: 25px;
+  }
+
+  .logo-wrap {
+    width: 90px;
+  }
+
+  .stats {
+    padding-top: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="neha-page">
+
+  <main class="main-card">
+
+    <!-- LOGO -->
+    <div class="logo-wrap">
+      <img
+        src="https://www.image2url.com/r2/default/images/1796395669463-13d2759a-8e74-48ca-9e00-8bc2a06865e3.png"
+        alt="NEHA ARMY Logo">
+    </div>
+
+    <!-- CATEGORY -->
+    <div class="badge">
+      🛡 COMMUNITY &amp; STRATEGY
+    </div>
+
+    <!-- HEADLINE -->
+    <h1 class="headline">
+      WELCOME TO
+      <span>NEHA ARMY</span>
+    </h1>
+
+    <!-- DESCRIPTION -->
+    <div>
+      <div class="sub-heading">
+        🔥 MANAGER DIRECT NUMBER SHOT PROVIDE 🔥
+      </div>
+
+      <p class="description">
+        Market Trends • Strategy Discussions • Daily Updates
+      </p>
+    </div>
+
+    <!-- JOIN BUTTON -->
+    <button class="join-button" onclick="joinTelegram()">
+      ➤ &nbsp; JOIN VIP CHANNEL &nbsp; →
+    </button>
+
+    <!-- ACCESS -->
+    <div class="access">
+      ⚡ INSTANT ACCESS • FREE COMMUNITY
+    </div>
+
+    <!-- TIMER -->
+    <div class="timer">
+      ⚡ TELEGRAM OPENING IN <span id="countdown">5</span>s...
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+
+      <div class="stat">
+        <strong>24/7</strong>
+        <small>COMMUNITY</small>
+      </div>
+
+      <div class="stat">
+        <strong>125K+</strong>
+        <small>MEMBERS</small>
+      </div>
+
+      <div class="stat">
+        <strong>LIVE</strong>
+        <small>UPDATES</small>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script>
+/* Telegram Channel */
+const telegramLink = "https://t.me/+8A1ReXeJdWRjOGM9";
+
+/* Button Click */
+function joinTelegram() {
+  window.location.href = telegramLink;
+}
+
+/* Visual Countdown - No Automatic Redirect */
+let seconds = 5;
+const countdown = document.getElementById("countdown");
+
+const timerInterval = setInterval(() => {
+  seconds--;
+
+  if (seconds >= 0) {
+    countdown.textContent = seconds;
+  }
+
+  if (seconds <= 0) {
+    clearInterval(timerInterval);
+    document.querySelector(".timer").innerHTML =
+      "⚡ TELEGRAM READY • JOIN NOW";
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
